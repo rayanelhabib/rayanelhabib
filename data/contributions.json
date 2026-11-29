@@ -1,21 +1,21 @@
 {
   "username": "rayanelhabib",
-  "generated_at": "2026-11-28T16:26:06Z",
+  "generated_at": "2026-11-29T16:33:14Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 10100,
-  "active_days": 332,
-  "avg_per_active_day": 30.4,
+  "total_contributions": 9760,
+  "active_days": 325,
+  "avg_per_active_day": 30.0,
   "current_streak": {
-    "length": 1,
-    "start": "2026-11-27",
-    "end": "2026-11-27"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
-    "length": 321,
-    "start": "2025-11-23",
+    "length": 314,
+    "start": "2025-11-30",
     "end": "2026-10-09"
   },
   "best_day": {
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 388
+      "total": 48
     },
     {
       "month": "2025-12",
@@ -77,34 +77,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 59
-    },
-    {
-      "date": "2025-11-24",
-      "count": 44
-    },
-    {
-      "date": "2025-11-25",
-      "count": 44
-    },
-    {
-      "date": "2025-11-26",
-      "count": 51
-    },
-    {
-      "date": "2025-11-27",
-      "count": 47
-    },
-    {
-      "date": "2025-11-28",
-      "count": 47
-    },
-    {
-      "date": "2025-11-29",
-      "count": 48
-    },
     {
       "date": "2025-11-30",
       "count": 48
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-11-28",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
       "count": 0
     }
   ]
